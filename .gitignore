@@ -155,3 +155,23 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Docusaurus production build
+build/
+
+# Raw geospatial data (keep large files out of Git)
+*.tif
+*.tiff
+*.parquet
+*.gpkg
+*.geojson
+*.shp
+*.shx
+*.dbf
+*.prj
+
+# Python / Jupyter (for future domain pipelines)
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/

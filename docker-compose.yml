@@ -1,0 +1,8 @@
+services:
+  docs:
+    build: ./docs-site
+    volumes:
+      - ./docs-site:/app
+      - /app/node_modules
+    ports:
+      - "3000:3000"
